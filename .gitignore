@@ -1,0 +1,20 @@
+# Node
+node_modules/
+build/
+
+# Java
+target/
+*.class
+*.jar
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
